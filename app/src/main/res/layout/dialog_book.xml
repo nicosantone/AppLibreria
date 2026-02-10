@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/bg_dark"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!-- Título del diálogo -->
+    <TextView
+        android:id="@+id/tvDialogTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Agregar libro"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/accent_text"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Título del libro -->
+    <EditText
+        android:id="@+id/etTitle"
+        android:hint="Título"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/edittext_background"
+        android:textColor="@color/white"
+        android:textColorHint="@color/hint_text"
+        android:padding="12dp" />
+
+    <!-- Autor -->
+    <EditText
+        android:id="@+id/etAuthor"
+        android:hint="Autor"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/edittext_background"
+        android:textColor="@color/white"
+        android:textColorHint="@color/hint_text"
+        android:padding="12dp" />
+
+    <!-- Año -->
+    <EditText
+        android:id="@+id/etYear"
+        android:hint="Año"
+        android:inputType="number"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/edittext_background"
+        android:textColor="@color/white"
+        android:textColorHint="@color/hint_text"
+        android:padding="12dp" />
+
+    <!-- Categoría -->
+    <EditText
+        android:id="@+id/etCategory"
+        android:hint="Categoría"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="24dp"
+        android:background="@drawable/edittext_background"
+        android:textColor="@color/white"
+        android:textColorHint="@color/hint_text"
+        android:padding="12dp" />
+
+    <!-- Botón Guardar -->
+    <Button
+        android:id="@+id/btnSave"
+        android:text="Guardar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/btn_primary" />
+
+</LinearLayout>

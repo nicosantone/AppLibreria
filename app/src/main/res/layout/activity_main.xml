@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_dark">
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:text="Bienvenido a Saint Books!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="32dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnGoBooks"
+        android:text="Ver libros"
+        android:background="@drawable/btn_primary"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"/>
+
+    <Button
+        android:id="@+id/btnGoUsers"
+        android:text="Ver usuarios"
+        android:background="@drawable/btn_secondary"
+        android:textColor="@color/text_primary"
+        android:layout_marginBottom="32dp"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"/>
+
+    <!-- NUEVO: Botón Logout / Ingresar -->
+    <Button
+        android:id="@+id/btnLogout"
+        android:text="Cerrar sesión"
+        android:background="@drawable/btn_secondary"
+        android:textColor="@color/text_primary"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"/>
+</LinearLayout>

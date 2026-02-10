@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/dark_background">
+
+    <!-- Nombre editable -->
+    <EditText
+        android:id="@+id/etName"
+        android:hint="Nombre"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="12dp"
+        android:padding="12dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/hint_text"
+        android:background="@drawable/edittext_background" />
+
+    <!-- Email NO editable (pero bien estilizado) -->
+    <TextView
+        android:id="@+id/tvEmail"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="12dp"
+        android:padding="12dp"
+        android:text="Email"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:gravity="center_vertical"
+        android:background="@drawable/edittext_background"
+        android:alpha="0.5" />
+
+    <!-- Rol editable -->
+    <EditText
+        android:id="@+id/etRole"
+        android:hint="Rol"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginBottom="24dp"
+        android:padding="12dp"
+        android:textColor="@color/text_primary"
+        android:textColorHint="@color/hint_text"
+        android:background="@drawable/edittext_background" />
+
+    <!-- Botón Guardar -->
+    <Button
+        android:id="@+id/btnSaveUser"
+        android:text="Guardar"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:background="@drawable/btn_primary"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold" />
+
+</LinearLayout>

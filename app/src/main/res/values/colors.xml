@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_dark">#1A1C1E</color>
+    <color name="bg_dark_alt">#22252A</color>
+    <color name="primary">#7A5CFF</color>
+    <color name="primary_dark">#5F46CC</color>
+    <color name="secondary">#3C3F44</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B3B3B3</color>
+    <color name="input_background">#2A2D32</color>
+    <color name="input_stroke">#4B4F55</color>
+
+    <color name="surface_dark">#1E1C24</color>    <!-- fondo de tarjetas / inputs -->
+    <color name="outline_dark">#2A2830</color>    <!-- bordes sutiles -->
+    <color name="accent_text">#FFFFFF</color>     <!-- texto claro -->
+    <color name="muted_text">#BEBCC6</color>      <!-- texto secundario / hints -->
+
+    <color name="hint_text">#9EA7B3</color>
+    <color name="card_background">#1F1F1F</color>
+    <color name="dark_background">#121212</color>
+
+
+
+</resources>

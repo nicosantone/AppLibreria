@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "354540234122",
+    "project_id": "libreria2p",
+    "storage_bucket": "libreria2p.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:354540234122:android:c934e98896c1bc7ed3d473",
+        "android_client_info": {
+          "package_name": "com.example.amsegundoparcial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzaMIH0fhGOFLdPmOPGMKdafR1bprRCXI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
